@@ -1,0 +1,1 @@
+This is a webite to help Binghamton Students apply to study abroad at Korea University.
