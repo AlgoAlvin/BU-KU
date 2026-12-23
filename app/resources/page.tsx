@@ -3,7 +3,7 @@ export const metadata = { title: "Resources" };
 
 const links = [
   { href: "https://www.gilmanscholarship.org", label: "Gilman Scholarship Program" },
-  { href: "https://www.binghamton.edu", label: "Binghamton University (replace with the study abroad office page)" },
+  { href: "https://www.binghamton.edu/offices/iegi/education-abroad/", label: "Binghamton University's Study Abroad Office" },
 ];
 
 export default function Resources() {

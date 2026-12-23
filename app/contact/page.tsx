@@ -9,6 +9,8 @@ export default function Contact() {
       <p className="mt-4">
         <a href={`mailto:${site.email}`} className="text-2xl font-bold text-bing underline underline-offset-4">{site.email}</a>
       </p>
+      <p className="mt-6">Or contact me through Instagram at <a href="https://www.instagram.com/alvinlaii_/" className="text-2xl font-bold text-bing underline underline-offset-4">@alvinlaii_</a>
+      </p>
     </div>
   );
 }

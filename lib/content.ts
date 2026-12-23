@@ -1,9 +1,9 @@
 // Edit this file to change the site's text. Replace anything marked "Replace" with your own story.
 export const site = {
-  title: "Binghamton to Korea",
-  author: "Your Name",
-  email: "you@binghamton.edu",
-  hostUniversity: "your host university in Korea",
+  title: "A Bearcat's Guide to Studying Abroad in South Korea",
+  author: "Alvin Lai",
+  email: "alai2@binghamton.edu",
+  hostUniversity: "Korea University",
   tagline: "How I studied abroad in South Korea as a Binghamton student, and how you can too.",
 };
 
@@ -18,8 +18,8 @@ export const sections: Section[] = [
     pages: [
       { slug: "timeline", title: "Timeline", summary: "What to do and when, starting a year out.",
         body: [
-          "Start about a year before you want to leave. Meet with the study abroad office first, because they set the deadlines that everything else hangs on.",
-          "Replace this with your own timeline: when you met your advisor, when applications opened, when you were accepted, and when you booked flights.",
+          "Start about 8 months before you want to leave to be conservative. Confirm with the study abroad office first, because they have their own deadlines for their programs.",
+          "To preface, I studied abroad in the Spring 2026 semester, so I thought about applying in the summer of 2025 and started it around mid-July. Check when the program's application opens and closes, it might vary per semester/year.",
         ] },
       { slug: "essays", title: "Essays", summary: "How I approached the application essays.",
         body: [
